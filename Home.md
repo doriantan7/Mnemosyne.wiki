@@ -5,7 +5,7 @@
 
 ## Analyse
 
-- [Cahier des charges](Cahier des charges)
+- [Cahier des charges](https://github.com/doriantan7/Mnemosyne/wiki/Cahier-des-charges)
 - [Schéma base de donnée](schéma base de données)
 - [Maquettes]
 - [Gantt]
